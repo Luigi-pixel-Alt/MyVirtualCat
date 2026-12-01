@@ -1,9 +1,10 @@
 # MyVirtualCat
 
 Para usar o MyVirtualCat você precisa:
-Descompactar a pasta que está presente nos releases;
-Encontrar o atalho MyVirtualCat;
-Abrir o Atalho MyVirtualCat; 
+
+Descompactar o arquivo ZIP que está presente nos releases,
+Encontrar o atalho MyVirtualCat,
+Abrir o Atalho MyVirtualCat.
 
 # Aviso:
 O gato roda em Python, e eu não sei se é necessário mudar para um executável ou não,
